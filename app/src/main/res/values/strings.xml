@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">TugasIndividu1</string>
+    <string name="login">Login</string>
+    <string name="username">Username</string>
+    <string name="password">Password</string>
+    <string name="profile_image">Foto Profil</string>
+    <string name="name">Nama Pengguna</string>
+    <string name="email">user@email.com</string>
+    <string name="edit_profile">Edit Profile</string>
+    <string name="info">Informasi Pribadi</string>
+    <string name="phone_number">No. HP: 08xxxxxxxxxx</string>
+    <string name="address">Alamat: Cimahi, Indonesia</string>
+</resources>
